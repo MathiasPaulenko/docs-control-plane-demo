@@ -1,0 +1,10 @@
+# Replace the placeholder team handles before requiring these reviews.
+# Later rules win when several patterns match the same file.
+
+/README.md @MathiasPaulenko
+/docs/ @MathiasPaulenko
+/docs/runbook.md @MathiasPaulenko
+/docs/adr/ @MathiasPaulenko
+/api/ @MathiasPaulenko
+/tools/docs/ @MathiasPaulenko
+/.github/workflows/docs-control.yml @MathiasPaulenko
